@@ -57,6 +57,11 @@ The full texts of the reviewed studies are not redistributed; each row links to 
 New WSP studies appear every day. Open an issue or a pull request with the link; it will be read, coded with the same
 forms and added to the list and to the next arXiv version of the survey.
 
+### Suggested studies for the next update
+
+- [Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?](https://arxiv.org/abs/2611.38097) (Yang et al.) · [Code](https://github.com/Yangxinyee/steering-out-of-the-loop)
+- [Can AI Agents Repair Patient World Models?](https://arxiv.org/abs/2612.13763) (Yang et al.) · [Code](https://github.com/Yangxinyee/patient-wm-agent-repair)
+
 ## Paper list (cut-off 21 November 2026)
 
 Operation: R read, W write from scratch, E edit or repair.
